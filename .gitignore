@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pkl
+*.log
+data/raw/*
+data/processed/*
+.ipynb_checkpoints/
